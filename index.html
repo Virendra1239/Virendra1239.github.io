@@ -2946,7 +2946,7 @@ window.__vbedmSupabaseSdkReady = new Promise(resolve => {
       '<div class="qstat"><span class="qstat-val">' + apprRem + '</span><span class="qstat-lbl">Approved Remixers</span></div>' +
       '<div class="qstat"><span class="qstat-val">' + db.categories.length + '</span><span class="qstat-lbl">Folders / Categories</span></div>' +
       '</div>' +
-      heroHtml +
+      heroHtml + '<section class="card" aria-label="About Virendra Babu EDM King" style="margin:14px 0;padding:16px;"><h2 style="margin:0 0 6px;font-size:1.15rem;">Virendra Babu EDM King - Bhojpuri DJ Remix Music</h2><p style="color:var(--mut);margin:0;">Explore Bhojpuri, Hindi, Bhakti and EDM DJ remixes, humming bass mixes, latest uploads, remixer folders, and song requests on the Virendra Babu EDM King portal.</p></section>' +
       '<div class="sec-head"><h2 class="sec-title">🔥 Latest Uploads</h2></div>' +
       '<div class="cat-strip">' + cats.map(c => '<button class="cat-pill ' + (state.catFilter===c?'act':'') + '" onclick="state.catFilter=' + jsArg(c) + ';renderAll();">' + esc(c) + '</button>').join('') + '</div>' +
       '<div class="toolbar">' +
